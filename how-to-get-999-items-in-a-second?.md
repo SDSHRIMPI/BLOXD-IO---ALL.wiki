@@ -1,0 +1,3 @@
+# to do this, go to TAB - then you need to hold down shift and click on any item you want You will r# eceive 999 items in one second.
+
+MINI WIKI? yes...
